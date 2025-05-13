@@ -43,4 +43,4 @@ VIDEO_DURATION_MINUTES=1                     # Duración máxima en minutos para
 ```
 
 > [!NOTE]  
-> Este archivo también se encuentra en el directorio raíz del repositorio.
+> Este archivo también se encuentra en el directorio raíz del repositorio con el nombre de **env.example**
