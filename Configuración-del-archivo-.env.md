@@ -1,5 +1,3 @@
-## Configuración del entorno (`.env`)
-
 Para crear y utilizar el fichero de variables de entorno (`.env`) que debe ubicarse **en el directorio raíz** del proyecto. A modo de ejemplo, puedes basarte en el siguiente archivo:
 
 
